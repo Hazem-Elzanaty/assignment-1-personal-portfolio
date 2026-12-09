@@ -1,0 +1,244 @@
+* {
+    box-sizing: border-box;
+}
+body {
+  background-color: #eff1f7;
+}
+.clear-fix {
+  clear: both;
+}
+.container {
+  width: 80%;
+  margin: auto;
+}
+.container .head {
+  text-align: center;
+  color: white;
+  background-color: #1e4f80;
+  padding: 20px;
+  border-radius: 10px;
+}
+.nav {
+  margin: auto;
+}
+.nav a {
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+  background-color: #153b60;
+  padding: 10px 15px;
+  margin: 5px;
+  border-radius: 25px;
+}
+/* /////////////////////// */
+.container #about {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 25px;
+  margin-top: 20px;
+}
+
+.container #about h2 {
+  color: #173d64;
+  margin-bottom: 10px;
+  padding-left: 30px;
+}
+
+.container #about hr {
+  margin-bottom: 20px;
+  margin-left: 30px;
+  width: 90%;
+}
+
+.container #about .picture {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  float: left;
+  margin-left: 30px;
+  margin-bottom: 25px;
+}
+.container #about .picture img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+.container #about .about-text {
+  float: right;
+  width: 70%;
+}
+.container #about .about-text p {
+  color: #444444;
+}
+.container #about .about-text span {
+  color: #1769aa;
+  font-weight: bold;
+}
+.container #about .about-text a {
+  text-decoration: none;
+  display: inline-block;
+  background-color: #1769aa;
+  color: white;
+  border-radius: 10px;
+  padding: 20px 25px;
+  margin-top: 15px;
+}
+/* ///// */
+.container #skill {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 25px;
+  margin-top: 20px;
+}
+
+.container #skill h2 {
+  color: #173d64;
+  margin-bottom: 10px;
+  padding-left: 30px;
+}
+
+.container #skill hr {
+  margin-bottom: 20px;
+  margin-left: 30px;
+  width: 90%;
+}
+.container #skill .skill-p {
+  padding-left: 60px;
+  color: #444444;
+}
+.container #skill .skill-container {
+  width: 90%;
+  margin: auto;
+}
+.container #skill .skill-container div {
+  border: 3px solid #e4eaf0;
+  float: left;
+  width: 23%;
+  margin: 20px 10px;
+  padding: 20px;
+  background-color: #e9eef2;
+  border-radius: 10px;
+  color: #444444;
+}
+.container #skill .skill-container div h3 {
+  color: #1769aa;
+}
+/* ////////////////// */
+
+.container #experience {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 25px;
+  margin-top: 20px;
+}
+
+.container #experience h2 {
+  color: #173d64;
+  margin-bottom: 10px;
+  padding-left: 30px;
+}
+
+.container #experience hr {
+  margin-bottom: 20px;
+  margin-left: 30px;
+  width: 90%;
+}
+
+.container #experience .job {
+  background-color: #f9fbfd;
+  border-left: 4px solid #2878bd;
+  border-radius: 8px;
+  padding: 15px;
+  margin: 0px 30px 15px 30px;
+}
+
+.container #experience .job .image {
+  width: 50px;
+  height: 50px;
+  border: 1px solid #e4eaf0;
+  border-radius: 10px;
+  padding: 5px;
+  float: left;
+  margin-top: 15px;
+}
+
+.container #experience .job .image img {
+  width: 100%;
+  height: 100%;
+}
+
+.container #experience .job .job-info {
+  float: left;
+  margin-left: 15px;
+}
+
+.container #experience .job .job-info h3 {
+  color: #222222;
+  font-size: 15px;
+  margin-bottom:15px;
+}
+
+.container #experience .job .job-info .company {
+  color: #2878bd;
+  font-weight: 600;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.container #experience .job .job-info .date {
+  color: #555555;
+  font-size: 12px;
+}
+
+.container #experience .job .disc {
+  color: #444444;
+  font-size: 13px;
+  margin-top: 12px;
+}
+/* //////////////////// */
+.container #contact{
+    background-color: #1e4f80;
+    color: white;
+    border-radius: 10px;
+    padding: 25px;
+    margin-top: 20px;
+}
+.container #contact  h2{
+margin-bottom: 10px;
+padding-left: 30px;
+} 
+.container #contact  hr{
+  margin-bottom: 20px;
+  margin-left: 30px;
+  width: 90%;
+  color: #e4eaf0;
+}
+.container #contact  p{
+    margin-left: 40px;
+    margin-top: 50px;
+}
+.container #contact  a {
+  text-decoration: none;
+  display: inline-block;
+  background-color: #153b60;
+  color: white;
+  border-radius: 10px;
+  padding: 20px 25px;
+  margin: 30px 5px;
+}
+.container #contact  .email-link{
+    margin-left: 30px;
+}
+/* //////////////////// */
+.container .footer{
+    text-align: center;
+    background-color: #0A1C38;
+    color: white;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 10px;
+
+}
+.container .footer span{
+    color: #7db3e8;
+}
